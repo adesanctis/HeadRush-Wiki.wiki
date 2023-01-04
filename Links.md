@@ -14,4 +14,7 @@
 
 
 # Misc
+[Eleven Rack amps with pics](https://www.elevenrackpresets.com/ElevenRackampswithpics1.pdf)
+
+[Eleven Rack Amps - www.guitarmasterclass.com](https://www.guitarmasterclass.net/guitar_forum/index.php?act=attach&type=post&id=43476)
 

@@ -23,7 +23,9 @@
 [Official Site](https://www.headrushfx.com/it/mx5-mx5xeu)
 
 # HeadRush Cloud
+[HeadRush Forum](https://headrushforum.com/)
 
+[HeadRush | Effect and Control List](https://support.headrushfx.com/en/support/solutions/articles/69000801099-headrush-effect-and-control-list)
 
 [Amps and Pedals list.pdf](https://headrushforum.com/uploads/short-url/RhFAwxA0JuP3lLD2scl1WQpe6z.pdf)
 

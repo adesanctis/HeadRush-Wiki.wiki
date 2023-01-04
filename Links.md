@@ -1,5 +1,10 @@
 # Official Documentation
 ## PedalBoard
+[HeadRush Pedalboard - User Guide v2.1.1](http://cdn.inmusicbrands.com/HeadRush/pedalboard/Pedalboard-UserGuide-v2_1_1.pdf)
+
+[HeadRush Pedalboard - Quickstart Guide v2.1.3](https://cdn.inmusicbrands.com/HeadRush/pedalboard/Pedalboard-Quickstart-Guide-v2_1_3.pdf)
+
+[Downloads](https://www.headrushfx.com/it/pedalboard-pedalboardxeu#amfile_attachment)
 
 ## GigBoard
 [HeadRush Gigboard - User Guide v2.1](http://cdn.inmusicbrands.com/HeadRush/gigboard/Gigboard-UserGuide-v2_1.pdf)

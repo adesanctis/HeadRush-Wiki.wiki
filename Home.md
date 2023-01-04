@@ -1,2 +1,2 @@
 # HeadRush Wiki
-This Wiki collects information reated to HeadRush FX
+This Wiki collects information related to HeadRush FX

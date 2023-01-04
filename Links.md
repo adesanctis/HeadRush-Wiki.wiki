@@ -22,6 +22,15 @@
 
 [Official Site](https://www.headrushfx.com/it/mx5-mx5xeu)
 
+# HeadRush Cloud
+
+
+[Amps and Pedals list.pdf](https://headrushforum.com/uploads/short-url/RhFAwxA0JuP3lLD2scl1WQpe6z.pdf)
+
+[HeadRush Unofficial Guide](https://docs.google.com/spreadsheets/d/e/2PACX-1vSpKHgScFa80oqPp3chjqoTdDv3zC9kBGhE7l5wPkhyHoZW02Kx4TP5G3nqizJruOFXNXh05x-paFYW/pub?output=ods)
+
+[HeadRush Unofficial - DRAFT.pdf](https://headrushforum.com/uploads/short-url/wRN5oo1DDF5P5Z7Ss9TKsxfH3Za.pdf)
+
 # User Groups
 [headrush pedalboard, gigboard, and mx-5 user group](https://www.facebook.com/groups/345985817200201)
 

@@ -14,6 +14,8 @@
 
 
 # Misc
+[factory preset.pdf](https://www.facebook.com/download/803127483439572/factory%20preset.pdf?av=1485443896&eav=AfZ7aJ9yVVc5OWgVutHPQNuQkN7B9H5JYRKGgVC3LuYr_sqs9nodB6q8nq066Pk9yfs&paipv=0&hash=AcreQHSl7GMI0ROCOAc&__cft__[0]=AZWUrB4SjqEmwEAwzjtwrrBb-56TP0_eVsgBQXtE4Qv7RZADMwkuXK_5FMaYVreqM0oywWrzV02tpKIMzF1cdw4FyS-7CgLM2vXSNdtQ7vrAsZgXelIR7HOK3qy6wtELurx9XXhuEpyxdaPZv7lAuHLCiuNZzyzuq25d2CrkA7hIoA&__tn__=H-R)
+
 [Headrush Models 2.5 - Roby Rocks](https://drive.google.com/file/d/1Ta7mskjKwaFSTZDLceEg3z1IdlQnTNsJ/view)
 
 [HeadRush Amp & Effect list1.1.pdf](https://www.facebook.com/download/201490843869379/HeadRush%20Amp%20%26%20Effect%20list1.1.pdf?av=1485443896&eav=AfZYZCqcm9lV675WcIaWDtU3IE53fAVUzUKYWjf9FHu1v-GSlz128sgbYTAzHXHRfe4&paipv=0&hash=AcphrplzuXCRO4QsUkI&__cft__[0]=AZWhgiKGhHGQLI_VDYA9HAOf3EgeNoPFGjRm17XojPqzb4ZM1hb5u_b6OJJeUhoQVrtnx8cxSbcFpx1kWWB2-53d9Chg3BgSz5grnE2iueUMRIIlnn2fG4-20YRuw1A57O7LMx6gWwn4m6e0Cn65r79wLfUJRZTCiF7xaQPjn25_Dg&__tn__=H-R)

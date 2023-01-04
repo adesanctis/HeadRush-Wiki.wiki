@@ -26,3 +26,5 @@
 
 [Eleven Rack Amps - www.guitarmasterclass.com](https://www.guitarmasterclass.net/guitar_forum/index.php?act=attach&type=post&id=43476)
 
+[Eleven Rack Reference](https://fdocuments.in/download/eleven-rack-reference)
+

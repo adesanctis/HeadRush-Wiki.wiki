@@ -13,7 +13,14 @@
 
 [HeadRush Gigboard Firmware Update v2.4](https://cdn.inmusicbrands.com/HeadRush/gigboard/v2_4_0_0122/READ_ME_HeadRush_Gigboard_Firmware_Update_v2.4.pdf)
 
+[Official Site](https://www.headrushfx.com/it/gigboard-gigboardxeu)
+
 ## MX5
+[HeadRush MX5 User Guide v1.5](https://cdn.inmusicbrands.com/HeadRush/mx5/MX5_User_Guide_v1.5.pdf)
+
+[HeadRush MX5 Quickstart Guide v1.7](https://cdn.inmusicbrands.com/HeadRush/mx5/MX5_Quickstart_Guide_v1.7.pdf)
+
+[Official Site](https://www.headrushfx.com/it/mx5-mx5xeu)
 
 # User Groups
 [headrush pedalboard, gigboard, and mx-5 user group](https://www.facebook.com/groups/345985817200201)

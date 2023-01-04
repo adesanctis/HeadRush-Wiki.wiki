@@ -14,6 +14,8 @@
 
 
 # Misc
+[Headrush Models 2.5 - Roby Rocks](https://drive.google.com/file/d/1Ta7mskjKwaFSTZDLceEg3z1IdlQnTNsJ/view)
+
 [Eleven Rack amps with pics](https://www.elevenrackpresets.com/ElevenRackampswithpics1.pdf)
 
 [Eleven Rack Amps - www.guitarmasterclass.com](https://www.guitarmasterclass.net/guitar_forum/index.php?act=attach&type=post&id=43476)

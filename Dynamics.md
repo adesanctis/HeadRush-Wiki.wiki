@@ -4,7 +4,9 @@
 # Compressors
 
 ## GRAY COMP
-Inspired by a well-loved solid-state ’70s compressor pedal, Gray Comp can add singing sustain to leads or lend power and girth to chunky rhythm guitar parts.
+Inspired by a well-loved solid-state ’70s Ross compressor pedal, Gray Comp can add singing sustain to leads or lend power and girth to chunky rhythm guitar parts.
+
+![Ross Compressor](https://cdn2.bigcommerce.com/server300/tv7rc/products/3549/images/3623/ross1__24488.1558129070.1280.1280.jpg?c=2)
 
 ### Sustain 
 Sets the threshold, and thus, the amount of compression, in the Compressor effect.

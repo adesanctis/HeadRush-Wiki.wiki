@@ -15,6 +15,8 @@ This effect is based on the Compressor plug-in from the Dynamics III plug-in set
 ### Threshold
 Sets the level that your signal must exceed to trigger compression or limiting. Signals that go above this level will be compressed. Signals that are below it, will not.
 
+![Attack-Release Compression](https://dt7v1i9vyp3mf.cloudfront.net/styles/news_large/s3/imagelibrary/q/qa031701b-JlhrvcaIP3qArkhMwUJ8aXPyGmluFG3u.jpg)
+
 ### Attack
 Sets the attack time or the rate at which gain is reduced after the input signal crosses the threshold you've set. The smaller the value, the faster the attack. The faster the attack, the more rapidly the Compressor reduces the signal's volume. If you use fast attack times, you should generally use a proportionally longer release time, particularly when the material contains many fast peaks, (such as a staccato palm-muted guitar part). Very fast attack times (especially below 1 ms) can produce undesirable distortion on guitar.
 

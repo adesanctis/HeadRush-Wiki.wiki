@@ -61,3 +61,5 @@
 
 [Eleven Rack Reference](https://fdocuments.in/download/eleven-rack-reference)
 
+[Eleven Rack User Guide](http://akmedia.digidesign.com/support/docs/Eleven_Rack_User_Guide_80930.pdf)
+

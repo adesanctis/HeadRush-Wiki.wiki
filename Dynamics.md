@@ -10,6 +10,8 @@ based on Ross Compressor
 
 This effect is based on the Compressor plug-in from the Dynamics III plug-in set that comes with Pro Tools. It lets you control the dynamics of your guitar signal, much like Gray Comp. However, while Gray Comp emulates a classic guitar-specific compressor pedal with a smooth, liquid tone, Dyn3 Comp is more versatile, acting more like an outboard compressor used in recording situations. This effect includes the following controls:
 
+![Compressing Signal](https://mynewmicrophone.com/wp-content/uploads/2021/01/mnm_Compression_Graph_Threshold_Ratio.jpeg)
+
 ### Threshold
 Sets the level that your signal must exceed to trigger compression or limiting. Signals that go above this level will be compressed. Signals that are below it, will not.
 

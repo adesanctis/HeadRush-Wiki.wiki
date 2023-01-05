@@ -4,7 +4,13 @@
 # Compressors
 
 ## GRAY COMP
-based on Ross Compressor
+Inspired by a well-loved solid-state ’70s compressor pedal, Gray Comp can add singing sustain to leads or lend power and girth to chunky rhythm guitar parts.
+
+### Sustain 
+Sets the threshold, and thus, the amount of compression, in the Compressor effect.
+
+### Level 
+Sets the overall output volume of the effect
 
 ## DYN111 COMP
 

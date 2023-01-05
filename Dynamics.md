@@ -27,5 +27,7 @@ Sets the compression ratio, or the amount of compression applied as your signal 
 
 ### Knee
 Sets the sharpness of the gain curve the compressor follows when reducing gain.  As you increase this control, it goes from applying "hard-knee" compression to "soft-knee" compression:
+
 With hard-knee compression, compression begins when the input signal exceeds the threshold. This can sound abrupt and is ideal for limiting.
+
 With soft-knee compression, gentle compression begins and increases gradually as the input signal approaches the threshold, and reaches full compression after exceeding the threshold. This creates smoother compression. 

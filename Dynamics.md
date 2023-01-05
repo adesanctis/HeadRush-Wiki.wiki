@@ -19,18 +19,20 @@ Sets the overall output volume of the effect
 
 This effect is based on the Compressor plug-in from the Dynamics III plug-in set that comes with Pro Tools. It lets you control the dynamics of your guitar signal, much like Gray Comp. However, while Gray Comp emulates a classic guitar-specific compressor pedal with a smooth, liquid tone, Dyn3 Comp is more versatile, acting more like an outboard compressor used in recording situations. This effect includes the following controls:
 
-![Compressing Signal](https://mynewmicrophone.com/wp-content/uploads/2021/01/mnm_Compression_Graph_Threshold_Ratio.jpeg)
+![Dynamics III plug-in](http://sounddesignacademy.com/wp-content/uploads/2015/06/Screen-Shot-2015-06-22-at-1.52.36-PM.png)
 
 ### Threshold
 Sets the level that your signal must exceed to trigger compression or limiting. Signals that go above this level will be compressed. Signals that are below it, will not.
 
-![Attack-Release Compression](https://dt7v1i9vyp3mf.cloudfront.net/styles/news_large/s3/imagelibrary/q/qa031701b-JlhrvcaIP3qArkhMwUJ8aXPyGmluFG3u.jpg)
+![Compressing Signal](https://mynewmicrophone.com/wp-content/uploads/2021/01/mnm_Compression_Graph_Threshold_Ratio.jpeg)
 
 ### Attack
 Sets the attack time or the rate at which gain is reduced after the input signal crosses the threshold you've set. The smaller the value, the faster the attack. The faster the attack, the more rapidly the Compressor reduces the signal's volume. If you use fast attack times, you should generally use a proportionally longer release time, particularly when the material contains many fast peaks, (such as a staccato palm-muted guitar part). Very fast attack times (especially below 1 ms) can produce undesirable distortion on guitar.
 
 ### Release
 Sets the length of time it takes for the Compressor/Limiter to be fully deactivated after the input signal drops below the threshold you've set. Release times should be set long enough that if signal levels repeatedly rise above the threshold, the gain reduction "recovers" smoothly. If the release time is too short, the gain can rapidly fluctuate as the compressor repeatedly tries to recover from the gain reduction. If the release time is too long, a loud section of the audio material could cause an effect called "pumping and breathing" in which quieter parts of the signal are affected in ways that may or may not be desirable.
+
+![Attack-Release Compression](https://dt7v1i9vyp3mf.cloudfront.net/styles/news_large/s3/imagelibrary/q/qa031701b-JlhrvcaIP3qArkhMwUJ8aXPyGmluFG3u.jpg)
 
 ### Gain
 Lets you boost overall output gain to compensate for heavily compressed or limited signals.

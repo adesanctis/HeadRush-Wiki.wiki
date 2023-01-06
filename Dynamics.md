@@ -8,6 +8,10 @@ On guitar, distortion is the most common effect, and one of the reasons people l
 
 Compressor makes it fun to play clean. But they are also great for dirty rhythm or leads, to add sustain and fatness to the sound. They also work great run into other pedals like Chorus pedals, to fill out the sound and add more sparkle.
 
+A compressor also helps to boost a clean tone, making your guitar more audible over other instruments. If you find your guitar is drowned out by drums or bass, then your compressor can help here bringing the tone into focus. 
+
+It can also help to boost the high-end sound, which is fantastic for those playing country or western tunes. More commonly, we see compressors used with this genre, as they help deliver the higher sounds or funk lines. 
+
 ![Compressed Audio](https://www.4soundengineers.com/wp-content/uploads/2015/05/threshold-1024x683.jpg)
 
 ### Pros
@@ -27,6 +31,18 @@ Reduce volume dynamics
 # Typical Settings
 
 # Where you should put compressor
+
+The Official Textbook of Pedal Placement™ states that, apart from vintage fuzz and wah, compression should always be first in the chain. Compression reduces the dynamic range of your signal, squashing the peaks and preventing any notes from jumping uncomfortably out of the mix. For clean sounds, like those used by Funk or Country players, this is just what you want – a nice, even clean tone without slicing anyone’s heads off. 
+
+Placing the compressor after effects means you can end up compressing the sounds of the effects, changing the character of those pedals, especially the delays and overdrives. This can impact your overall output, and leave you with strange effects that you don’t want!
+
+It’s usual studio practice to plug a guitar into a great-sounding amp, stick a mic in front of it and record that signal. It’s also very common practice to add compression to that signal after the event, either as you record or at some point in the mixing process. Using much more subtle compression than you’d expect from a Funk player’s stompbox, a studio engineer will preserve the relationship between a guitar and an overdriven amp while keeping a consistent volume and presence in the mix – also adding the “everything is just better” effect that you can expect from a good compressor. 
+
+Not only will this give you the “finished” guitar tone I described above – one that sounds like it’s straight off a hit record – but it also offers an advantage to players who like to ride the guitar’s volume control, always staying somewhere in the no man’s land between clean and dirty. 
+
+Many of the world’s more accomplished players prefer this technique to using an array of boosts and drives. It’s dynamic, expressive and musical but sometimes, especially in a more crowded mix, your tone can get a little lost as you turn down. This is where a compressor after your drive, preamp or amp simulator can really help. Because a compressor evens out the difference between loud and quiet, it will compensate for the volume drop you experience when you clean up your tone.
+
+
 
 ## GRAY COMP
 During the mid- to late-’70s, Kustom Electronics produced a line of guitar effects pedals under the Ross brand. Unfortunately, sales were sluggish, and the Ross family of pedals disappeared by the ’80s. In recent years, guitarists have re-discovered the lineup—in particular, the gray-colored Ross Compressor. From a schematics standpoint, the Ross Compressor and the MXR Dynacomp are surprisingly similar, though the Ross has a slightly warmer tone. For our version, we faithfully emulated a completely stock original circuit. 

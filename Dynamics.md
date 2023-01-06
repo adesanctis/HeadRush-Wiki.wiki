@@ -92,3 +92,14 @@ Sets the sharpness of the gain curve the compressor follows when reducing gain. 
 With hard-knee compression, compression begins when the input signal exceeds the threshold. This can sound abrupt and is ideal for limiting.
 
 With soft-knee compression, gentle compression begins and increases gradually as the input signal approaches the threshold, and reaches full compression after exceeding the threshold. This creates smoother compression. 
+
+# SIDE COMP
+This is a side-chain compressor effect, which uses the HeadRush Pedalboard's effects return as the side-chain input.
+
+Note: When this effect is in your signal chain, the FX Loop will be disabled.
+
+What is a side chain compressor?
+
+Sidechain compression is when the level of one instrument or sound triggers a compressor to control the level of another sound.
+
+While sidechaining isn't necessary, by any means, it is one of the most helpful techniques in modern music production for creating clarity, whether you're using it on vocals, drums, bass, synths, keys, or guitars.

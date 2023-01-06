@@ -1,1 +1,1 @@
-Images, documents and text are mainly taken from internet, so intellctual property owns to their original creator. No commercial use is allowed.
+Most of images, documents and text are mainly taken from internet, so intellectual property owns to their original creators and are used just for didactical purpose. No commercial use is allowed.

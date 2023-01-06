@@ -2,7 +2,19 @@
 
 
 # Compressors
-Compressors have been used in recording and live broadcasts for many, many decades. They are usually used to keep the signal level even, to sit in the mix right and to be heard. But on guitar, they are more often used as an effect than for simple leveling. But it's a VOLUME-based effect, it does not change your tone or add distortion. On guitar, distortion is the most common effect, and one of the reasons people love distortion is that it adds sustain (the note will hold longer) and compression (less of a percussive sound, a more musical sound like a voice). Even clean, the best guitar sounds are through a loud amp that gives you natural tube compression for sustain, and a nice fat string attack. But these days, we usually can't have our amps up loud enough to get that nice amp tube compression, so a pedal will help you out and make your amp sound and feel more like a loud amp. I often say that a compressor makes it fun to play clean. But they are also great for dirty rhythm or leads, to add sustain and fatness to the sound. They also work great run into other pedals like Chorus pedals, to fill out the sound and add more sparkle.
+Compressors have been used in recording and live broadcasts for many, many decades. They are usually used to keep the signal level even, to sit in the mix right and to be heard. But on guitar, they are more often used as an effect than for simple leveling. But it's a VOLUME-based effect, it does not change your tone or add distortion. 
+
+On guitar, distortion is the most common effect, and one of the reasons people love distortion is that it adds sustain (the note will hold longer) and compression (less of a percussive sound, a more musical sound like a voice). Even clean, the best guitar sounds are through a loud amp that gives you natural tube compression for sustain, and a nice fat string attack. But these days, we usually can't have our amps up loud enough to get that nice amp tube compression, so a pedal will help you out and make your amp sound and feel more like a loud amp. 
+Compressor makes it fun to play clean. But they are also great for dirty rhythm or leads, to add sustain and fatness to the sound. They also work great run into other pedals like Chorus pedals, to fill out the sound and add more sparkle.
+
+### Pros
+Fat Sound
+Enhance low level notes
+Reduce high level notes
+Enhance note sustain
+
+### Cons
+Reduce volume dynamics
 
 ## GRAY COMP
 Inspired by a well-loved solid-state ’70s Ross compressor pedal, Gray Comp can add singing sustain to leads or lend power and girth to chunky rhythm guitar parts.

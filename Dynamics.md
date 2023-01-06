@@ -103,3 +103,6 @@ What is a side chain compressor?
 Sidechain compression is when the level of one instrument or sound triggers a compressor to control the level of another sound.
 
 While sidechaining isn't necessary, by any means, it is one of the most helpful techniques in modern music production for creating clarity, whether you're using it on vocals, drums, bass, synths, keys, or guitars.
+
+![immagine](https://user-images.githubusercontent.com/17178477/210944833-29ecdb54-10fb-484f-84cd-1d991bf685ef.png)
+

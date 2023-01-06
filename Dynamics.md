@@ -1,7 +1,7 @@
 # Dynamics
 
 
-# Compressors
+# What is it?
 Compressors have been used in recording and live broadcasts for many, many decades. They are usually used to keep the signal level even, to sit in the mix right and to be heard. But on guitar, they are more often used as an effect than for simple leveling. But it's a VOLUME-based effect, it does not change your tone or add distortion. 
 
 On guitar, distortion is the most common effect, and one of the reasons people love distortion is that it adds sustain (the note will hold longer) and compression (less of a percussive sound, a more musical sound like a voice). Even clean, the best guitar sounds are through a loud amp that gives you natural tube compression for sustain, and a nice fat string attack. But these days, we usually can't have our amps up loud enough to get that nice amp tube compression, so a pedal will help you out and make your amp sound and feel more like a loud amp. 
@@ -19,8 +19,14 @@ Reduce high level notes
 
 Enhance note sustain
 
+Control clipping (on attack note)
+
 ### Cons
 Reduce volume dynamics
+
+# Typical Settings
+
+# Where you should put compressor
 
 ## GRAY COMP
 During the mid- to late-’70s, Kustom Electronics produced a line of guitar effects pedals under the Ross brand. Unfortunately, sales were sluggish, and the Ross family of pedals disappeared by the ’80s. In recent years, guitarists have re-discovered the lineup—in particular, the gray-colored Ross Compressor. From a schematics standpoint, the Ross Compressor and the MXR Dynacomp are surprisingly similar, though the Ross has a slightly warmer tone. For our version, we faithfully emulated a completely stock original circuit. 

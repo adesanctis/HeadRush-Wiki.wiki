@@ -5,6 +5,7 @@
 Compressors have been used in recording and live broadcasts for many, many decades. They are usually used to keep the signal level even, to sit in the mix right and to be heard. But on guitar, they are more often used as an effect than for simple leveling. But it's a VOLUME-based effect, it does not change your tone or add distortion. 
 
 On guitar, distortion is the most common effect, and one of the reasons people love distortion is that it adds sustain (the note will hold longer) and compression (less of a percussive sound, a more musical sound like a voice). Even clean, the best guitar sounds are through a loud amp that gives you natural tube compression for sustain, and a nice fat string attack. But these days, we usually can't have our amps up loud enough to get that nice amp tube compression, so a pedal will help you out and make your amp sound and feel more like a loud amp. 
+
 Compressor makes it fun to play clean. But they are also great for dirty rhythm or leads, to add sustain and fatness to the sound. They also work great run into other pedals like Chorus pedals, to fill out the sound and add more sparkle.
 
 ### Pros
@@ -21,7 +22,9 @@ Reduce volume dynamics
 
 ## GRAY COMP
 During the mid- to late-’70s, Kustom Electronics produced a line of guitar effects pedals under the Ross brand. Unfortunately, sales were sluggish, and the Ross family of pedals disappeared by the ’80s. In recent years, guitarists have re-discovered the lineup—in particular, the gray-colored Ross Compressor. From a schematics standpoint, the Ross Compressor and the MXR Dynacomp are surprisingly similar, though the Ross has a slightly warmer tone. For our version, we faithfully emulated a completely stock original circuit. 
+
 The Sustain knob controls the amount of compression, while the Level knob controls the amount of post-compression gain. It’s a straightforward effect that sounds great for clean country lead guitar tones or for further overdriving distorted amps. 
+
 Inspired by a well-loved solid-state ’70s Ross compressor pedal, Gray Comp can add singing sustain to leads or lend power and girth to chunky rhythm guitar parts.
 
 ![Ross Compressor](https://cdn2.bigcommerce.com/server300/tv7rc/products/3549/images/3623/ross1__24488.1558129070.1280.1280.jpg?c=2)

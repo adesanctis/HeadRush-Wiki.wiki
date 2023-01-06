@@ -41,7 +41,7 @@ Inspired by a well-loved solid-state ’70s Ross compressor pedal, Gray Comp can
 Sets the threshold, and thus, the amount of compression, in the Compressor effect.
 
 ### Level 
-Sets the overall output volume of the effect
+Sets the overall output volume of the effect after compression
 
 ## DYN111 COMP
 

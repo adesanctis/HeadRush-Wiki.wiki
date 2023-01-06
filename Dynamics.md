@@ -20,6 +20,8 @@ Enhance note sustain
 Reduce volume dynamics
 
 ## GRAY COMP
+During the mid- to late-’70s, Kustom Electronics produced a line of guitar effects pedals under the Ross brand. Unfortunately, sales were sluggish, and the Ross family of pedals disappeared by the ’80s. In recent years, guitarists have re-discovered the lineup—in particular, the gray-colored Ross Compressor. From a schematics standpoint, the Ross Compressor and the MXR Dynacomp are surprisingly similar, though the Ross has a slightly warmer tone. For our version, we faithfully emulated a completely stock original circuit. 
+The Sustain knob controls the amount of compression, while the Level knob controls the amount of post-compression gain. It’s a straightforward effect that sounds great for clean country lead guitar tones or for further overdriving distorted amps. 
 Inspired by a well-loved solid-state ’70s Ross compressor pedal, Gray Comp can add singing sustain to leads or lend power and girth to chunky rhythm guitar parts.
 
 ![Ross Compressor](https://cdn2.bigcommerce.com/server300/tv7rc/products/3549/images/3623/ross1__24488.1558129070.1280.1280.jpg?c=2)

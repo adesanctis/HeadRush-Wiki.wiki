@@ -9,8 +9,11 @@ Compressor makes it fun to play clean. But they are also great for dirty rhythm 
 
 ### Pros
 Fat Sound
+
 Enhance low level notes
+
 Reduce high level notes
+
 Enhance note sustain
 
 ### Cons

@@ -1,0 +1,1 @@
+Images, documents and text are mainly taken from internet, so intellctual property owns to their original creator. No commercial use is allowed.

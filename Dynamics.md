@@ -8,6 +8,8 @@ On guitar, distortion is the most common effect, and one of the reasons people l
 
 Compressor makes it fun to play clean. But they are also great for dirty rhythm or leads, to add sustain and fatness to the sound. They also work great run into other pedals like Chorus pedals, to fill out the sound and add more sparkle.
 
+![Compressed Audio](https://www.4soundengineers.com/wp-content/uploads/2015/05/threshold-1024x683.jpg)
+
 ### Pros
 Fat Sound
 

@@ -100,7 +100,10 @@ Note: When this effect is in your signal chain, the FX Loop will be disabled.
 
 What is a side chain compressor?
 
-Sidechain compression is when the level of one instrument or sound triggers a compressor to control the level of another sound.
+
+It is a type of compression where the effect level on one instrument is controlled by the volume level of another instrument. A common example would be making the compression level on a bass controlled by the output volume of the kick drum. So when the kick drum sounds, the bass gets more compressed so it can keep cutting through the mix.
+
+Sidechain compression is particularly popular in dance pop because it allows instruments to cut through a mix at all times. When other instruments in a mix get louder, the sidechain effect increases so that the track it’s on will never be drowned out. 
 
 While sidechaining isn't necessary, by any means, it is one of the most helpful techniques in modern music production for creating clarity, whether you're using it on vocals, drums, bass, synths, keys, or guitars.
 

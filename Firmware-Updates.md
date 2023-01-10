@@ -68,20 +68,23 @@ pressing Footswitch #3.
 ## Since Firmware Version 2.3.0
 • Setlists can now be freely exported and imported between the HeadRush Pedalboard, Gigboard, and MX5 (Note:
 The Song View feature is still only available on the HeadRush Pedalboard).
+
 • Tap Tempo can now be assigned to a footswitch via the Hardware Assign page.
+
 • Added ANXIETY OD V2 to the Distortion category.
+
 • Bug Fixes:
-> o Resolved an issue where the footswitch mode setting (Stomp, Rig, etc.) would not be retained between power
-> cycles.
-> o Resolved an issue where a Scene LED would be incorrectly lit when loading a rig if the rig was previously
-> saved with a scene enabled and then saved again with the scene disabled.
-> o Resolved an issue where Scenes were occasionally not functioning correctly after importing a rig to a different
-> type of HeadRush device (e.g., Pedalboard to MX5).
+> o Resolved an issue where the footswitch mode setting (Stomp, Rig, etc.) would not be retained between power cycles.
+
+> o Resolved an issue where a Scene LED would be incorrectly lit when loading a rig if the rig was previously saved with a scene enabled and then saved again with the scene disabled.
+
+> o Resolved an issue where Scenes were occasionally not functioning correctly after importing a rig to a different type of HeadRush device (e.g., Pedalboard to MX5).
+
 > o Resolved an issue where Ambiverb was still audible if a volume pedal was before it and set to 0%.
+
 > o Resolved an issue where MX5 would sometimes freeze on power off.
-> • Known Issues:
-> o Very Rare: Immediately after updating, MX5 may get stuck on the “Loading...” screen. To resolve this, reboot
-> the unit by holding the power button or disconnecting/reconnecting the power cable from the MX5, and then
-> restarting the unit. If this happens, it will only happen once, and no user data will be lost.
-> o Very Rare: After power on, the initial rig loaded may be missing its IR. To resolve this, reboot MX5 and reload
-> the rig, or reselect the IR on the IR block’s detail edit page. No user data will be lost.
+
+• Known Issues:
+> o Very Rare: Immediately after updating, MX5 may get stuck on the “Loading...” screen. To resolve this, reboot the unit by holding the power button or disconnecting/reconnecting the power cable from the MX5, and then restarting the unit. If this happens, it will only happen once, and no user data will be lost.
+
+> o Very Rare: After power on, the initial rig loaded may be missing its IR. To resolve this, reboot MX5 and reload the rig, or reselect the IR on the IR block’s detail edit page. No user data will be lost.

@@ -30,16 +30,30 @@ For the development of the SM7, Shure engineers were given the SM57 cartridge el
 
 ![immagine](https://user-images.githubusercontent.com/17178477/211643417-145e95e2-3dc6-40eb-a780-d49eee7b213a.png)
 
-
 ## Shure SM57/DYN 57
+The SM57 is one of those rare mics that always sounds good and never sounds bad. If you’re miking a guitar amp, snare drum, or brass instrument and aren’t sure which mic to use, throw up an SM57. It may not deliver mind-blowing results, but it will always sound good. That said, sometimes it is the best-sounding mic for the job. 
 
 ![immagine](https://user-images.githubusercontent.com/17178477/211642233-583be956-5188-43a0-b2fe-7143b5bbb7d5.png)
 
+[Shure SM57](http://recordinghacks.com/microphones/Shure/SM57)
+
 ## Sennheiser MD409/DYN 409
+
+![immagine](https://user-images.githubusercontent.com/17178477/211645172-32156049-98c4-4060-84c4-45b591e4133b.png)
+
+[Sennheiser MD409](http://xaudiaelektrik.blogspot.com/2022/06/testing-sennheiser-md409-family.html)
 
 ## Sennheiser MD421/DYN 421
 
+![immagine](https://user-images.githubusercontent.com/17178477/211645351-4b22ab0c-4afe-4085-8c05-dad58f02bd4b.png)
+
+[Sennheiser MD-421](http://recordinghacks.com/microphones/Sennheiser/MD-421)
+
 ## Neumann U67/COND 67
+
+![immagine](https://user-images.githubusercontent.com/17178477/211645467-16b47d78-7ab4-43a3-b4fc-77d1500a9d70.png)
+
+[Neumann U-67](http://recordinghacks.com/microphones/Neumann/U-67)
 
 ## Neumann U87/COND 87
 

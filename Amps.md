@@ -1,1 +1,5 @@
-# Amps
+# Orange AD30HTC (Clean)/’05 TANGERINE 30 CH1
+
+# Orange AD30HTC (Drive)/’05 TANGERINE 30 CH2
+
+# Fender ’59 Bassman/59 TWEED BASS

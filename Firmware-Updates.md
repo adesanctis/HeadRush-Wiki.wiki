@@ -2,10 +2,12 @@
 Important: Please back up all of your current rig, setlist, model preset, loop and/or impulse response (IR) files from
 HeadRush to your computer before updating the firmware.
 
-1. Connect your computer to the HeadRush MX5’s USB port using a standard USB cable.
+1. Connect your computer to the HeadRush device's USB port using a standard USB cable.
 2. With your computer powered on, power on the HeadRush MX5 using the power switch.
 3. Tap the ••• icon in the upper-right corner of the screen and then tap Global Settings.
 4. In the Global Settings page, tap the ••• icon in the upper-right corner, and then tap USB Transfer. On your computer, your HeadRush MX5 will appear as a mass-storage device called HeadRush.
+
+![immagine](https://user-images.githubusercontent.com/17178477/211573782-105d3102-e808-4532-99de-83fe5d18bffe.png)
 
 Windows users: If this is the first time you’ve connected it to this computer, you may need to wait a minute while
 it installs the class-compliant drivers.

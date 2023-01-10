@@ -36,4 +36,5 @@ Done to close the updater window.
 7. Confirm your Headrush MX5 is using the latest firmware—tap the ••• icon in the upper-right corner, and tap
 Global Settings. The firmware version will appear at the bottom of the screen as: HEADRUSH v2.5.
 Congratulations—your HeadRush MX5 now has the latest firmware!
+
 For additional help, visit headrushfx.com/support.

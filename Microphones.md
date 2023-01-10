@@ -19,7 +19,7 @@ Neumann U 87 Ai frequency response (cardioid mode)
 ![immagine](https://user-images.githubusercontent.com/17178477/211642345-e6861c69-619b-488c-a788-3ff4df7c68da.png)
 Neumann KM 184 frequency response
 
-# Ribbon Micophones
+# Ribbon Microphones
 The sound of a ribbon microphone has a rolled off high end which is different from our condenser microphones. It is not rolled off in a bad way, it is rolled off in a more natural way that more closely resembles the sound we hear in real life. Ribbon microphones are more sound pressure sensitive than condensers and react differently depending on how close to the sound source they are positioned. If a ribbon is placed close to the sound source, the high end is rolled off. However, when the microphone is moved farther away from the sound generating source, the high end does not appear rolled off but more has a more natural presence with clean and clear highs coming through. Ribbons are popular with a more distant miking technique such as drums overhead or even room sound microphones. Guitars, horns, and drums benefit from ribbons because they smooth out the sometimes harsh highs that these instruments can produce. One must take extra care with the placement of the ribbon next to the sound source.
 
 ![immagine](https://user-images.githubusercontent.com/17178477/211642432-27272c21-d60a-4896-a21a-708d3b12b315.png)

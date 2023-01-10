@@ -68,3 +68,38 @@
 
 # Mesa Boogie Dual Rectifier (Vintage)/92 TREADPLATE VINTAGE
 
+# Matchless DC30/93 MS30
+
+# Peavey 5150 II (Clean)/99 PV51 II CLEAN
+
+# Peavey 5150 II (Crunch)/99 PV51 II CRUNCH
+
+# Peavey 5150 II (Lead)/99 PV51 II LEAD
+
+# Bogner Ecstasy 101B (Green Channel)/RB-01B GREEN
+
+# Bogner Ecstasy 101B (Blue Channel)/RB-01B BLUE
+
+# Bogner Ecstasy 101B (Red Channel)/RB-01B RED
+
+# Soldano SLO-100 (Clean)/SL-100 CLEAN
+
+# Soldano SLO-100 (Crunch)/SL-100 CRUNCH
+
+# Soldano SLO-100 (Drive)/SL-100 DRIVE
+
+# Soldano SLO-100 (Extreme)/89 SL-100 EXT RANGE
+
+# ENGL Powerball II (Channel 1)/11 EPB II CLEAN
+
+# ENGL Powerball II (Channel 2)/11 EPB II CRUNCH
+
+# ENGL Powerball II (Channel 3)/11 EPB II LO-LEAD
+
+# ENGL Powerball II (Channel 4)/11 EPB II HI-LEAD
+
+# Roland Jazz Chorus 120 (Head)/84 J-120H
+
+# Gallien-Krueger 800RB/83 400R
+
+

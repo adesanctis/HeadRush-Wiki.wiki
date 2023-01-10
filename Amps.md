@@ -1,14 +1,22 @@
 # Orange AD30HTC (Clean)/’05 TANGERINE 30 CH1
 
+The AD30HTC is an amp head with pure tube sound in the classic Class A circuit (with 4 El84 amp tubes), which guarantees harmonious sounds with an impressive spectrum. The "TC" stands for "twin channel", where a lead channel available, ensuring sustain rich sounds even at lowest volume.
+
+![immagine](https://user-images.githubusercontent.com/17178477/211636589-ae3cf21b-f0f5-41df-bf95-9c9a0ba5c653.png)
+
 # Orange AD30HTC (Drive)/’05 TANGERINE 30 CH2
 
 # Fender ’59 Bassman/59 TWEED BASS
 Although the ’59 Bassman was originally designed with bass guitar in mind, it became the holy grail of tone for nearly all of the pioneering country, rock, and blues guitarists of the ’50s and ’60s. And its layout and circuit design became the blueprint for many others  to follow. 
 
+![immagine](https://user-images.githubusercontent.com/17178477/211637494-1999446f-f9b7-41db-ae12-6ab9e5fd4319.png)
+
 Our ’59 Tweed Bass’ knobs range from 0–10 (instead of 1–12 on the original) to better match the other amp sounds in Eleven Rack, and for consistency with automation and control surface controls. The Tweed Bass is also “jumped,” so you can feed both the Bright and Normal inputs; turn either the Instrument or Mic channel volume to zero to un-jump the channels.
 
 # Fender Tweed Deluxe/59 TWEED DELUXE
 Fender’s “Tweed” Deluxe became a recording studio favorite for everyone from ZZ Top’s Billy Gibbons to jazz/fusion legend Larry Carlton. With just a simple tone control, ’50s-era Deluxe amps deliver crunchy clean sounds when used with single-coil pickups, and fat leads when driven with humbuckers. 
+
+![immagine](https://user-images.githubusercontent.com/17178477/211637673-ad151f4d-583c-47a9-b520-3d9c1ecce4ff.png)
 
 For our emulation, the knobs range from 0–10 (instead of 1–12 on the original) to better match the other amps in Eleven Rack, and for consistency with automation and control surface controls. Our ’59 Tweed Lux is also “jumped,” so you can feed both the Instrument and Mic inputs in parallel; turn either the Instrument or Mic channel volume to zero to un-jump the channels
 
@@ -36,6 +44,8 @@ response of the original amp.
 
 # Fender Champ 6W/65 BLACK MINI
 based on the 1965 Fender Champ* combo amp
+
+![immagine](https://user-images.githubusercontent.com/17178477/211636395-b9e0af48-a730-4228-9b87-a0cd2ac70d43.png)
 
 Outputting a mere 5 watts of power through a single 6-inch speaker when it first arrived in ’55, the Fender Champ boasted just one power tube. Though small in stature and volume, the amp offers sweet, gently driven tones and straight-ahead spank in droves. 
 Its ability to produce classic tube amp sounds at low volumes made it a studio standard for decades. Our ‘65 Black Mini amp model is based on the ’60s-era 6-watt tube combo amp, with a single 8-inch speaker in an open-back configuration. Our version offers Volume, Treble, and Bass controls, and four Tremolo settings—Speed, Sync, Intensity, 

@@ -1,6 +1,7 @@
 ## Since Firmware Version 2.4
 • Added 2 new amp models to the AMP category:
 > o 84 J-120H
+
 > o 83 400R
 
 • Added ENV FILTER to the MODULATION FX category.
@@ -27,29 +28,40 @@ of the unit (via main volume knob or expression pedal) and then increasing it.
 ## Since Firmware Version 2.3.1
 • Added 4 new amp models to the AMP category:
 > o 11 EPB II HI-LEAD
+
 > o 11 EPB II LO-LEAD
+
 > o 11 EPB II CRUNCH
+
 > o 11 EPB II CLEAN
+
 • Added 4 new FX to the DISTORTION category:
 > o B DIST 7000
+
 > o OCT FUZZ
+
 > o D250 DRIVE
+
 > o S1 DRIVE
+
 • Improved the TUNER accuracy and speed.
+
 • Changed the Start/Stop (Footswitch #1) and Record/Overdub/Play (Footswitch #2) functions of MX5’s looper to
 happen on press; Moved Clear, Peel, and Length functions are now accessible via a separate bank of controls by
 pressing Footswitch #3.
+
 • Bug Fixes:
 > o Resolved an issue where the default preset name of the input block setting would not appear when powered on.
-> o Resolved an issue where an asterisk (unsaved rig indicator) would not appear after saving an individual block
-> preset within a rig.
-> o Resolved an issue where a loud pop would occur when increasing the BBD Delay’s input gain parameter over
-> 50%.
-> o Resolved an issue where Reverse Delay and Tape Echo would get extremely loud when the mix value is set
-> over 90%.
+
+> o Resolved an issue where an asterisk (unsaved rig indicator) would not appear after saving an individual block preset within a rig.
+
+> o Resolved an issue where a loud pop would occur when increasing the BBD Delay’s input gain parameter over 50%.
+
+> o Resolved an issue where Reverse Delay and Tape Echo would get extremely loud when the mix value is set over 90%.
+
 > o Resolved an issue where the RELEASE, TONE, and TAILS parameters were missing from the AMBI VERB effect.
-> o Resolved an issue where switching between rigs with doubled cabs would sometimes cause a reduction in
-> the level of the left output.
+
+> o Resolved an issue where switching between rigs with doubled cabs would sometimes cause a reduction in the level of the left output.
 
 ***
 

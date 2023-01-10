@@ -1,1 +1,1 @@
-Most of images, documents and text are taken from internet (see )[Links](https://github.com/adesanctis/HeadRush-Wiki/wiki/Links), so intellectual properties own to their original creators and are used just for didactical purpose. 
+Most of images, documents and text are taken from internet (see [Links](https://github.com/adesanctis/HeadRush-Wiki/wiki/Links)), so intellectual properties own to their original creators and are used just for didactical purpose. 

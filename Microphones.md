@@ -9,7 +9,7 @@ Shure SM57 frequency response
 ![immagine](https://user-images.githubusercontent.com/17178477/211642663-bcfd209f-d7a2-458b-a28e-705277e5f882.png)
 Shure Beta 52A
 
-# Condense Microphones
+# Condenser Microphones
 
 The sonic signature of a condenser microphone is one of a more exaggerated and prominent high frequency response. There is usually a bump at the resonant frequency of the diaphragm in the frequency response of the microphone. This bump is what gives the condenser its sonic signature. Smaller diaphragms have a bump at a higher frequency which is usually less noticeable. This is due to the smaller size of the diaphragm. Condensers are most often used in the studio but can be seen in live locations as well. Condensers are known for amazing detail and clarity because of the thin and smaller diaphragms ability to react faster to sound. In the studio, they are used for drum overheads, acoustic guitars and vocals.
 
@@ -45,7 +45,7 @@ The SM57 is one of those rare mics that always sounds good and never sounds bad.
 
 ## Sennheiser MD421/DYN 421
 
-![immagine](https://user-images.githubusercontent.com/17178477/211645351-4b22ab0c-4afe-4085-8c05-dad58f02bd4b.png)
+![immagine](https://user-images.githubusercontent.com/17178477/211648786-06f4189f-d85a-45cf-bbb8-9b1b4f48ffad.png)
 
 [Sennheiser MD-421](http://recordinghacks.com/microphones/Sennheiser/MD-421)
 

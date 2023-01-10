@@ -29,14 +29,27 @@ With a single 12-inch Oxford speaker and a pair of 6V6s putting out just over 20
 For Eleven Rack, we’ve emulated both channels of this classic blackface-era amp. While both versions of our ’64 Black Panel Lux emulation include Tremolo (which Fender mislabeled as Vibrato), Normal is a single gain version, while Vibrato adds the additional gain stage like the original.
 
 # Fender Vibroverb/64 BLACK VIB
+based on the 1964 Fender Vibroverb* combo amp
+
+Produced for a short time in the mid-’60s, the Fender Vibroverb amp was one of the all-time great US-made smaller club amps. With an easy-to-overdrive but still not over-loud 40-watt 6L6GC-based power section and a single 15-inch speaker in an open-back cabinet, the amp strikes a great compromise between the crunch of smaller models in the line and the hall-filling clean tones of the larger models. Our amp offers a range of volume and tone controls, plus four Tremolo settings. We also added a midrange control (not found on the original) for more tonal versatility. Set it to ~7 to match the flat 
+response of the original amp.
 
 # Fender Champ 6W/65 BLACK MINI
+based on the 1965 Fender Champ* combo amp
+
+Outputting a mere 5 watts of power through a single 6-inch speaker when it first arrived in ’55, the Fender Champ boasted just one power tube. Though small in stature and volume, the amp offers sweet, gently driven tones and straight-ahead spank in droves. 
+Its ability to produce classic tube amp sounds at low volumes made it a studio standard for decades. Our ‘65 Black Mini amp model is based on the ’60s-era 6-watt tube combo amp, with a single 8-inch speaker in an open-back configuration. Our version offers Volume, Treble, and Bass controls, and four Tremolo settings—Speed, Sync, Intensity, 
+and Vibrato.
 
 # Fender Princeton/65 BLACK PRINCE
 
 # Fender Princeton Reverb/65 BLACK PRINCE REV
 
 # Fender Super Reverb “Blackface”/65 BLACK SR
+based on the 1965 Fender Super Reverb* combo amp
+
+Known for its chiming clean tones at comparatively high volumes, the ’65 Fender Super Reverb “blackface” 40-watt combo amp featured an all-tube design, tremolo and spring reverb effects, and four 10-inch speakers in an open-back configuration. The amp became a legend among country pickers, blues players, and other guitarists who favored high-volume clean tones. Our version offers Volume, Treble, Mid, and Bass controls, along with a Bright switch (which can be toggled on and off using the SW2 button) and four Tremolo settings—Speed, Sync, Intensity, and Vibrato—to capture the 
+full tone profile of the original.
 
 # Fender Twin Reverb “Blackface”/67 BLACK DUO
 based on a 1967 Fender Twin Reverb®
@@ -60,12 +73,22 @@ Normal channel.
 # Ampeg Portaflex B15-N/66 FLIP BASS
 
 # Ampeg SVT 300w/BLUE LINE BASS
+based on the 1969 Ampeg SVT* head
+
+When it comes to getting that big, ballsy, blow-’em-away tone, guitarists have their Marshalls. Bassists bow to the great Ampeg SVT bass amplifier. And now you can get that thunderous, sought-after sound of rock legends worldwide with our emulation of the vintage 300-watt 1969 Ampeg SVT bass amp head. Pair it with the 8x10 Blue Line speaker to re-create that massive legendary sound. On the original amp, the U-Lo and U-Hi controls are on-off switches. In our version, they’re continuously variable, so you can use them to add low or high harmonics to your tone. In addition, the Mid Frequency control setting is continuously variable, unlike the original’s set three-way switch.
 
 # Ampeg SVT 300w (Scooped)/69 BLUE LINE SCOOP
 
 # Marshall JTM45/65 J45
+based on the 1965 Marshall JTM45* head
+
+Originally released in 1962, the JTM45 was the first guitar amp made by Marshall and was based on the Fender Bassman. Designed as a cheaper alternative to Fender amps, the JTM45 became known for its warm, clean Fender Tweed-like sound, giving way to a dirtier bluesy sound when cranked—unlike later Marshall amps, which are known for their signature “crunch.” Our model features two bridged input channels, each with its own volume setting, which can be blended together using the Volume 1 and Volume 2 controls. Both have different tonalities—Channel 1 offers a fairly flat tonal 
+response, while Channel 2 is somewhat darker-sounding.
 
 # Marshall Super Lead Plexi (Variac Mod)/67 PLEXIGAS VARI
+based on the 1967 Marshall Super Lead "Plexi"* head with Variac modification
+
+When guitarists want it loud, they turn to Marshall, and the Super Lead “Plexi” was among the loudest when it arrived. Known for its warm, bluesy tone, the amp is embraced by many revered blues and rock guitarists, including Pete Townsend, Eric Clapton, and Angus Young. Our amp model is based on the 1967 100-watt tube head, similar to the amp we used as the basis for our ’69 Plexiglas 100w model. This amp simulates that amp having its voltage reduced by a variable transformer called a Variac—a custom mod made famous by Eddie Van Halen, producing the much-loved “Brown” tone. The amp’s two channels, which can be blended together using the two volume controls, offer different tones—Channel 1 has a fairly flat tonal response, while Channel 2 is somewhat darker-sounding.
 
 # Marshall Super Lead Plexi (EL34 tubes mod)/68 PLEXI EL84 MOD
 
@@ -77,6 +100,9 @@ Music shop owner and drum teacher Jim Marshall and the shop’s amp repairman, K
 For our emulation, we based it on the legendary 100-watt 1968/69 version, which also has the “lay down” transformers favored by Eddie Van Halen. We also “jumped” both channels like Eric Johnson’s setup.
 
 # Marshall Super Lead Plexi 50W/68 PLEXIGLAS 50W
+based on the 1968 Marshall Super Lead 50w* head
+
+In 1968, Marshall changed up the circuitry in its Super Lead Plexi series of amps, giving them more brightness, which brought out even more crunch. Our Plexiglas model is based on the legendary 1968 50-watt head, which was designed with a lower power tube plate voltage, and is known to break up at lower levels than its 100-watt counterpart. We also “jumped” both channels for even more gain.
 
 # Marshall JCM800 (Normal)/82 LEAD 800 100W
 based on a 1982 Marshall JCM800 2203 100-Watt head
@@ -101,12 +127,26 @@ The Mark IIc+ is one of the most desirable amps Mesa/Boogie ever made and can be
 # Mesa Boogie Mark IIc+(Coupling Cap Mod)/85 M-2 LEAD CAP MOD
 
 # Mesa Boogie Dual Rectifier (Modern)/92 TREADPLATE MODERN
+based on a 1992 Mesa/Boogie Dual Rectifier® head; Channel 3: Modern High Gain
+
+Released in 1989, Mesa/Boogie’s Dual Rectifier offered more tone-tweaking options and distortion than any Boogie before it. The amp became the industry standard for players looking to achieve a massive sound, gaining exposure at the end of the grunge period and finding its greatest fame in the “nu metal” scene. 
+
+For our ’92 Treadplate, we emulated two different channels and selected the appropriate rectifier and AC power switch setting. For Treadplate Modern, we set it on the Red channel using 6L6s, a silicon rectifier, and the Bold power setting for a tight, aggressive tone. 
 
 # Mesa Boogie Dual Rectifier (Raw)/92 TREADPLATE RAW
 
 # Mesa Boogie Dual Rectifier (Vintage)/92 TREADPLATE VINTAGE
+based on a 1992 Mesa/Boogie Dual Rectifier® head Vintage High Gain
+
+For Treadplate Vintage, we emulated the Orange channel with 6L6s, a tube rectifier, and the Spongy power setting for a more fluid lead tone.
 
 # Matchless DC30/93 MS30
+based on the 1993 Matchless DC-30* combo amp
+
+Known for its finely tuned, interactive tone controls and fresh take on classic “Class-A” amp topologies, the Matchless DC-30 amp claims a long list of celebrity fans with its range of sounds—from squeaky-clean all the way to beautifully overdriven high-gain tones. 
+
+Our model is based on Matchless’ first design—a boutique combo amp that features a 30-watt EL84-based power section and two 12-inch speakers in an open-back configuration. Customize your sound using a range of controls, including Volume 
+(controls preamp gain), Bass, Treble, Cut (reduces high treble frequencies), and Master (controls the master volume output).
 
 # Peavey 5150 II (Clean)/99 PV51 II CLEAN
 
@@ -115,18 +155,29 @@ The Mark IIc+ is one of the most desirable amps Mesa/Boogie ever made and can be
 # Peavey 5150 II (Lead)/99 PV51 II LEAD
 
 # Bogner Ecstasy 101B (Green Channel)/RB-01B GREEN
+based on the Bogner Ecstasy 101B* head Green (clean)
+
+With three distinct channels—Red (lead), Blue (rhythm), and Green (clean)—and a discrete preamp circuit for each channel, the 100-watt Bogner Ecstasy boutique amp enabled variety-hungry guitarists to achieve a huge range of vintage amp tones, without the tonal and ergonomic issues of modular amp setups. The Red channel excels at high-gain lead tones, the Blue is suited to chunky rhythm playing, and the Green focuses on clean tones. Our model offers a variety of volume, tone, gain, presence, and boost controls, plus a Bright switch.
 
 # Bogner Ecstasy 101B (Blue Channel)/RB-01B BLUE
+based on the Bogner Ecstasy 101B* head Blue (rhythm)
 
 # Bogner Ecstasy 101B (Red Channel)/RB-01B RED
+based on the Bogner Ecstasy 101B* Red (lead)
 
 # Soldano SLO-100 (Clean)/SL-100 CLEAN
+based on a 1989 Soldano SLO-100 Clean channel
+
+After gaining a reputation for making high-gain mods to old Marshall heads, Michael Soldano created his own SLO-100 100-watt amp, known for its singing sustain and clear articulation. For our ’89 SL-100, we emulated three different channels. Clean and Crunch both have the Bright/Normal switch of a stock SLO-100. For Drive, we emulated Warren Haynes’ (The Allman Brothers) Soldano’s bright switch mod. Set to Normal, the amp is stock. With Mod engaged, the treble boost that would normally happen at lower gain settings is removed, leading to a rounder, thicker sound. The Mod circuit has progressively less effect as the gain is raised, and no effect when the preamp is set to 10.
 
 # Soldano SLO-100 (Crunch)/SL-100 CRUNCH
+based on a 1989 Soldano SLO-100 Overdrive channel
 
 # Soldano SLO-100 (Drive)/SL-100 DRIVE
+based on a 1989 Soldano SLO-100 Super Lead Overdrive head
 
 # Soldano SLO-100 (Extreme)/89 SL-100 EXT RANGE
+based on a 1989 Soldano SLO-100 Super Lead Overdrive head
 
 # ENGL Powerball II (Channel 1)/11 EPB II CLEAN
 

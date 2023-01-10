@@ -57,14 +57,35 @@ The SM57 is one of those rare mics that always sounds good and never sounds bad.
 
 ## Neumann U87/COND 87
 
+![immagine](https://user-images.githubusercontent.com/17178477/211646963-6c3fff51-f18b-44cd-9764-c2a86ba0b218.png)
+
+[Neumann U-87](http://recordinghacks.com/microphones/Neumann/U-87-Ai)
+
 ## AKG C414 XLS/COND 414
+
+![immagine](https://user-images.githubusercontent.com/17178477/211647239-4f63576a-ba6e-4f54-9b03-cfa89a57b993.png)
+
+[AKG-Acoustics C-414-XLS](http://recordinghacks.com/microphones/AKG-Acoustics/C-414-XLS)
 
 ## Royer 121/RIBBON 121
 
+![immagine](https://user-images.githubusercontent.com/17178477/211647580-92a11af0-8c10-48ef-8df1-9e28b0343e11.png)
+
+[Royer-Labs R-121](http://recordinghacks.com/microphones/Royer-Labs/R-121)
+
 ## Electro-Voice RE20/DYN 20
+
+![immagine](https://user-images.githubusercontent.com/17178477/211647929-04e449e6-52ee-4f98-8505-a20904255447.png)
+
+[Electro-Voice RE20](http://recordinghacks.com/microphones/Electro-Voice/RE20)
 
 ## AKG D112/DYN 12
 
+![immagine](https://user-images.githubusercontent.com/17178477/211648144-015ec1da-1d23-4f6d-a280-36d3181a14e7.png)
+
+[AKG-Acoustics D-112](http://recordinghacks.com/microphones/AKG-Acoustics/D-112)
+
 # Links
 [www.acousticfields.com](https://www.acousticfields.com/microphones-dynamics-ribbons-and-condensers/)
+
 [mynewmicrophone.com](https://mynewmicrophone.com/differences-between-dynamic-condenser-ribbon-microphones/)

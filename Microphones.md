@@ -26,8 +26,14 @@ The sound of a ribbon microphone has a rolled off high end which is different fr
 Coles 4038 frequency response
 
 ## Shure SM7/DYN 7
+For the development of the SM7, Shure engineers were given the SM57 cartridge elements (Unidyne III) and asked, without restrictions on size or cost to essentially make it better. Very subjective perhaps, but thanks to its large diaphragm design and bigger housing, the SM7 has a wider frequency response; particularly in the lower frequency ranges. The optional presence peak or low cut filtering also allow greater control over frequency response, allowing you to tweak the mic to suit different guitar or amplifier combinations. If you like the SM57, but would welcome greater creative control over low and high frequency response, the SM7B could be the mic for you. (Click here for more information on what makes the SM7B different to the SM57) 
+
+![immagine](https://user-images.githubusercontent.com/17178477/211643417-145e95e2-3dc6-40eb-a780-d49eee7b213a.png)
+
 
 ## Shure SM57/DYN 57
+
+![immagine](https://user-images.githubusercontent.com/17178477/211642233-583be956-5188-43a0-b2fe-7143b5bbb7d5.png)
 
 ## Sennheiser MD409/DYN 409
 

@@ -33,13 +33,13 @@ For the development of the SM7, Shure engineers were given the SM57 cartridge el
 ## Shure SM57/DYN 57
 The SM57 is one of those rare mics that always sounds good and never sounds bad. If you’re miking a guitar amp, snare drum, or brass instrument and aren’t sure which mic to use, throw up an SM57. It may not deliver mind-blowing results, but it will always sound good. That said, sometimes it is the best-sounding mic for the job. 
 
-![immagine](https://user-images.githubusercontent.com/17178477/211642233-583be956-5188-43a0-b2fe-7143b5bbb7d5.png)
+![immagine](https://user-images.githubusercontent.com/17178477/211648451-66629619-5a60-4eb3-83f7-477652fdb549.png)
 
 [Shure SM57](http://recordinghacks.com/microphones/Shure/SM57)
 
 ## Sennheiser MD409/DYN 409
 
-![immagine](https://user-images.githubusercontent.com/17178477/211645172-32156049-98c4-4060-84c4-45b591e4133b.png)
+![immagine](https://user-images.githubusercontent.com/17178477/211648611-95eb99ea-0506-4c2e-a662-885a1eb00f90.png)
 
 [Sennheiser MD409](http://xaudiaelektrik.blogspot.com/2022/06/testing-sennheiser-md409-family.html)
 

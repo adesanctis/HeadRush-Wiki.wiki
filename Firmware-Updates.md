@@ -2,15 +2,24 @@
 • Added 2 new amp models to the AMP category:
 > o 84 J-120H
 > o 83 400R
+
 • Added ENV FILTER to the MODULATION FX category.
+
 • Added HOLD to the DYNAMICS/EQ FX category.
+
 • Added RESO DELAY to the REVERB/DELAY FX category.
+
 • Improved lower pitch tracking for the WHAM, HARM, and SHIMMER FX.
+
 • Added the ability to assign two scenes to one footswitch.
+
 • Changed the INPUT block’s GATE THRESHOLD parameter to have a factory default setting of -120.0 dB.
+
 • Fixed a very rare issue where the INPUT block’s noise gate feature would cause intermittent clicking.
+
 • Fixed a similar very rare issue where intermittent clicking could be heard when the turning down the main volume
 of the unit (via main volume knob or expression pedal) and then increasing it.
+
 • Other very minor UI/UX improvements and bug fixes.
 
 ***

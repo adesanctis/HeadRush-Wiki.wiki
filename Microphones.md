@@ -1,19 +1,50 @@
-# Shure SM7/DYN 7
+Microphones in the recording and sound reinforcement process are broken down into three main types: dynamics, ribbons, and condensers with each microphone sounding like their design parameters would indicate. Dynamics are large sounding because they need lots of energy to get the parts moving and this large energy requirement is translated electronically into a big sound. Ribbons are more delicate in design and function and produce a more detailed and smooth response with clarity. Ribbons are great for vocals because they bring out the tonal variances in voice without the high end artifacts. Condenser microphones are a cross between a ribbon and a dynamic, borrowing the best characteristics from both and combining these into a unique sounding microphone that has many different applications. 
 
-# Shure SM57/DYN 57
+# Dynamic Microphones
+Dynamic microphones have a prominent upper mid range with a weaker and more grainy high frequency range. They live up to their name by being dynamic and are particularly useful for drums, guitars, and sources that have more explosive content. Dynamic microphones need large amounts of energy to get the diaphragm moving but that energy transfer creates a unique sound that is characteristic of dynamics. It is a big sound that only a dynamic can produce.
 
-# Sennheiser MD409/DYN 409
+![immagine](https://user-images.githubusercontent.com/17178477/211642233-583be956-5188-43a0-b2fe-7143b5bbb7d5.png)
+Shure SM57 frequency response
 
-# Sennheiser MD421/DYN 421
+![immagine](https://user-images.githubusercontent.com/17178477/211642663-bcfd209f-d7a2-458b-a28e-705277e5f882.png)
+Shure Beta 52A
 
-# Neumann U67/COND 67
+# Condense Microphones
 
-# Neumann U87/COND 87
+The sonic signature of a condenser microphone is one of a more exaggerated and prominent high frequency response. There is usually a bump at the resonant frequency of the diaphragm in the frequency response of the microphone. This bump is what gives the condenser its sonic signature. Smaller diaphragms have a bump at a higher frequency which is usually less noticeable. This is due to the smaller size of the diaphragm. Condensers are most often used in the studio but can be seen in live locations as well. Condensers are known for amazing detail and clarity because of the thin and smaller diaphragms ability to react faster to sound. In the studio, they are used for drum overheads, acoustic guitars and vocals.
 
-# AKG C414 XLS/COND 414
+![immagine](https://user-images.githubusercontent.com/17178477/211642587-8f070aab-f2f8-4ca0-9056-ec1309c9fbf5.png)
+Neumann U 87 Ai frequency response (cardioid mode)
 
-# Royer 121/RIBBON 121
+![immagine](https://user-images.githubusercontent.com/17178477/211642345-e6861c69-619b-488c-a788-3ff4df7c68da.png)
+Neumann KM 184 frequency response
 
-# Electro-Voice RE20/DYN 20
+# Ribbon Micophones
+The sound of a ribbon microphone has a rolled off high end which is different from our condenser microphones. It is not rolled off in a bad way, it is rolled off in a more natural way that more closely resembles the sound we hear in real life. Ribbon microphones are more sound pressure sensitive than condensers and react differently depending on how close to the sound source they are positioned. If a ribbon is placed close to the sound source, the high end is rolled off. However, when the microphone is moved farther away from the sound generating source, the high end does not appear rolled off but more has a more natural presence with clean and clear highs coming through. Ribbons are popular with a more distant miking technique such as drums overhead or even room sound microphones. Guitars, horns, and drums benefit from ribbons because they smooth out the sometimes harsh highs that these instruments can produce. One must take extra care with the placement of the ribbon next to the sound source.
 
-# AKG D112/DYN 12
+![immagine](https://user-images.githubusercontent.com/17178477/211642432-27272c21-d60a-4896-a21a-708d3b12b315.png)
+Coles 4038 frequency response
+
+## Shure SM7/DYN 7
+
+## Shure SM57/DYN 57
+
+## Sennheiser MD409/DYN 409
+
+## Sennheiser MD421/DYN 421
+
+## Neumann U67/COND 67
+
+## Neumann U87/COND 87
+
+## AKG C414 XLS/COND 414
+
+## Royer 121/RIBBON 121
+
+## Electro-Voice RE20/DYN 20
+
+## AKG D112/DYN 12
+
+# Links
+[www.acousticfields.com](https://www.acousticfields.com/microphones-dynamics-ribbons-and-condensers/)
+[mynewmicrophone.com](https://mynewmicrophone.com/differences-between-dynamic-condenser-ribbon-microphones/)

@@ -1,5 +1,35 @@
 # Cabinets
 
+## Fender Champ/1X8 CUSTOM
+
+## Fender Deluxe Reverb “Blackface” (Jensen P12N)
+
+## Fender Tweed Deluxe (Jensen P12Q)
+
+## Ampeg Reverberocket (Jensen C15N)
+
+## Vox AC30 (Celestion Alnico Blue)
+
+## Fender Twin Reverb “Blackface” (Jensen C12N)
+
+## Bogner (Celestion V30)/2X12 B30
+
+## Roland JC-120/2X12 SILVER CONE
+
+## Fender ’59 Bassman (Jensen P10Q)/4X10 TWEED BASS
+
+## Fender Super Reverb “Blackface” (CTS Alnico)/4X10 BLACK SR
+
+## Marshall 1960AV (Celestion V30)/4X12 CLASSIC 30W
+
+## Marshall (Celestion G12-65)
+
+## Marshall 1960A (Celestion G12-H “Greenback”)/4X12 GREEN 25W
+
+## Marshall (Celestion G12-M)/4X12 GREEN 20W
+
+## Ampeg SVT “Blueline” (Towel Bar)/8X10 BLUE LINE
+
 # Impulse Response
 
 ## Marshall 1960AV (Celestion V70)/60S412V
